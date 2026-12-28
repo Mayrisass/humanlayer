@@ -76,3 +76,5 @@ require (
 	gopkg.in/cenkalti/backoff.v1 v1.1.0 // indirect
 	gopkg.in/yaml.v3 v3.0.1 // indirect
 )
+
+replace github.com/getkin/kin-openapi v0.132.0 => patch.socket.dev/gopatch/e1c5ba56-7e95-448e-bbf7-0d40cac73aab v0.132.0-socketpatch.1
